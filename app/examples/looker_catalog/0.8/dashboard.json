@@ -1,0 +1,255 @@
+[
+  {
+    "beginRendering": {
+      "surfaceId": "looker-dashboard-surface",
+      "root": "root"
+    }
+  },
+  {
+    "surfaceUpdate": {
+      "surfaceId": "looker-dashboard-surface",
+      "components": [
+        {
+          "id": "root",
+          "component": {
+            "Column": {
+              "children": {
+                "explicitList": [
+                  "db-header",
+                  "kpi-row",
+                  "db-divider",
+                  "table-header",
+                  "record-card-1",
+                  "record-card-2",
+                  "record-card-3"
+                ]
+              },
+              "alignment": "stretch"
+            }
+          }
+        },
+        {
+          "id": "db-header",
+          "component": {
+            "Text": {
+              "text": { "literalString": "Looker Analytics Dashboard" },
+              "usageHint": "h1"
+            }
+          }
+        },
+        {
+          "id": "kpi-row",
+          "component": {
+            "Row": {
+              "children": {
+                "explicitList": ["kpi-card-1", "kpi-card-2", "kpi-card-3"]
+              },
+              "distribution": "spaceBetween"
+            }
+          }
+        },
+        {
+          "id": "kpi-card-1",
+          "component": { "Card": { "child": "kpi-col-1" } }
+        },
+        {
+          "id": "kpi-col-1",
+          "component": {
+            "Column": {
+              "children": { "explicitList": ["kpi-label-1", "kpi-val-1"] },
+              "alignment": "center"
+            }
+          }
+        },
+        {
+          "id": "kpi-label-1",
+          "component": {
+            "Text": {
+              "text": { "literalString": "Total Sales" },
+              "usageHint": "caption"
+            }
+          }
+        },
+        {
+          "id": "kpi-val-1",
+          "component": {
+            "Text": {
+              "text": { "literalString": "$48,091" },
+              "usageHint": "h2"
+            }
+          }
+        },
+        {
+          "id": "kpi-card-2",
+          "component": { "Card": { "child": "kpi-col-2" } }
+        },
+        {
+          "id": "kpi-col-2",
+          "component": {
+            "Column": {
+              "children": { "explicitList": ["kpi-label-2", "kpi-val-2"] },
+              "alignment": "center"
+            }
+          }
+        },
+        {
+          "id": "kpi-label-2",
+          "component": {
+            "Text": {
+              "text": { "literalString": "Active Customers" },
+              "usageHint": "caption"
+            }
+          }
+        },
+        {
+          "id": "kpi-val-2",
+          "component": {
+            "Text": {
+              "text": { "literalString": "1,245" },
+              "usageHint": "h2"
+            }
+          }
+        },
+        {
+          "id": "kpi-card-3",
+          "component": { "Card": { "child": "kpi-col-3" } }
+        },
+        {
+          "id": "kpi-col-3",
+          "component": {
+            "Column": {
+              "children": { "explicitList": ["kpi-label-3", "kpi-val-3"] },
+              "alignment": "center"
+            }
+          }
+        },
+        {
+          "id": "kpi-label-3",
+          "component": {
+            "Text": {
+              "text": { "literalString": "Average Order Value" },
+              "usageHint": "caption"
+            }
+          }
+        },
+        {
+          "id": "kpi-val-3",
+          "component": {
+            "Text": {
+              "text": { "literalString": "$38.60" },
+              "usageHint": "h2"
+            }
+          }
+        },
+        {
+          "id": "db-divider",
+          "component": {
+            "Divider": { "axis": "horizontal" }
+          }
+        },
+        {
+          "id": "table-header",
+          "component": {
+            "Text": {
+              "text": { "literalString": "Detailed Performance Records" },
+              "usageHint": "h3"
+            }
+          }
+        },
+        {
+          "id": "record-card-1",
+          "component": { "Card": { "child": "record-layout-1" } }
+        },
+        {
+          "id": "record-layout-1",
+          "component": {
+            "Row": {
+              "children": { "explicitList": ["dim-1", "val-1"] },
+              "distribution": "spaceBetween"
+            }
+          }
+        },
+        {
+          "id": "dim-1",
+          "component": {
+            "Text": {
+              "text": { "literalString": "New York" },
+              "usageHint": "body"
+            }
+          }
+        },
+        {
+          "id": "val-1",
+          "component": {
+            "Text": {
+              "text": { "literalString": "$15,230" },
+              "usageHint": "h3"
+            }
+          }
+        },
+        {
+          "id": "record-card-2",
+          "component": { "Card": { "child": "record-layout-2" } }
+        },
+        {
+          "id": "record-layout-2",
+          "component": {
+            "Row": {
+              "children": { "explicitList": ["dim-2", "val-2"] },
+              "distribution": "spaceBetween"
+            }
+          }
+        },
+        {
+          "id": "dim-2",
+          "component": {
+            "Text": {
+              "text": { "literalString": "California" },
+              "usageHint": "body"
+            }
+          }
+        },
+        {
+          "id": "val-2",
+          "component": {
+            "Text": {
+              "text": { "literalString": "$12,840" },
+              "usageHint": "h3"
+            }
+          }
+        },
+        {
+          "id": "record-card-3",
+          "component": { "Card": { "child": "record-layout-3" } }
+        },
+        {
+          "id": "record-layout-3",
+          "component": {
+            "Row": {
+              "children": { "explicitList": ["dim-3", "val-3"] },
+              "distribution": "spaceBetween"
+            }
+          }
+        },
+        {
+          "id": "dim-3",
+          "component": {
+            "Text": {
+              "text": { "literalString": "Texas" },
+              "usageHint": "body"
+            }
+          }
+        },
+        {
+          "id": "val-3",
+          "component": {
+            "Text": {
+              "text": { "literalString": "$8,910" },
+              "usageHint": "h3"
+            }
+          }
+        }
+      ]
+    }
+  }
+]

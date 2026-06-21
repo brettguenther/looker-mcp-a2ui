@@ -1,0 +1,67 @@
+[
+  {
+    "beginRendering": {
+      "surfaceId": "looker-chart-surface",
+      "root": "root"
+    }
+  },
+  {
+    "surfaceUpdate": {
+      "surfaceId": "looker-chart-surface",
+      "components": [
+        {
+          "id": "root",
+          "component": {
+            "Column": {
+              "children": { "explicitList": ["chart-container"] },
+              "alignment": "stretch"
+            }
+          }
+        },
+        {
+          "id": "chart-container",
+          "component": {
+            "Column": {
+              "children": { "explicitList": ["chart-header", "main-chart"] },
+              "alignment": "center"
+            }
+          }
+        },
+        {
+          "id": "chart-header",
+          "component": {
+            "Text": {
+              "text": { "literalString": "Sales by Category" },
+              "usageHint": "h2"
+            }
+          }
+        },
+        {
+          "id": "main-chart",
+          "component": {
+            "VegaChart": {
+              "spec": {
+                "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+                "data": {
+                  "values": [
+                    { "label": "Apparel", "value": 15420.5 },
+                    { "label": "Electronics", "value": 12890.2 },
+                    { "label": "Home & Kitchen", "value": 9430.8 },
+                    { "label": "Sports & Outdoors", "value": 6120.4 },
+                    { "label": "Beauty", "value": 4150.1 }
+                  ]
+                },
+                "mark": "bar",
+                "encoding": {
+                  "x": { "field": "label", "type": "nominal", "axis": { "labelAngle": 0 } },
+                  "y": { "field": "value", "type": "quantitative" },
+                  "color": { "field": "label", "type": "nominal", "legend": null }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+]

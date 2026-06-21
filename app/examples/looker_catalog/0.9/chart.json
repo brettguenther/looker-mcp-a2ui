@@ -1,0 +1,60 @@
+[
+  {
+    "version": "v0.9",
+    "createSurface": {
+      "surfaceId": "looker-chart-surface",
+      "catalogId": "https://github.com/user/looker-mcp-a2ui/looker_catalog_definition.json"
+    }
+  },
+  {
+    "version": "v0.9",
+    "updateComponents": {
+      "surfaceId": "looker-chart-surface",
+      "components": [
+        {
+          "id": "root",
+          "component": "Canvas",
+          "children": ["chart-container"]
+        },
+        {
+          "id": "chart-container",
+          "component": "Column",
+          "align": "stretch",
+          "children": ["chart-header", "main-chart"]
+        },
+        {
+          "id": "chart-header",
+          "component": "Text",
+          "variant": "h2",
+          "text": { "path": "/chart/title" }
+        },
+        {
+          "id": "main-chart",
+          "component": "Chart",
+          "type": "bar",
+          "title": { "path": "/chart/title" },
+          "chartData": { "path": "/chart/items" }
+        }
+      ]
+    }
+  },
+  {
+    "version": "v0.9",
+    "updateDataModel": {
+      "surfaceId": "looker-chart-surface",
+      "path": "/",
+      "value": {
+        "chart": {
+          "title": "Sales by Category",
+          "items": [
+            { "label": "Apparel", "value": 15420.5 },
+            { "label": "Electronics", "value": 12890.2 },
+            { "label": "Home & Kitchen", "value": 9430.8 },
+            { "label": "Sports & Outdoors", "value": 6120.4 },
+            { "label": "Beauty", "value": 4150.1 }
+          ]
+        }
+      }
+    }
+  }
+]

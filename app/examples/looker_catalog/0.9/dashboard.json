@@ -1,0 +1,168 @@
+[
+  {
+    "version": "v0.9",
+    "createSurface": {
+      "surfaceId": "looker-dashboard-surface",
+      "catalogId": "https://github.com/user/looker-mcp-a2ui/looker_catalog_definition.json"
+    }
+  },
+  {
+    "version": "v0.9",
+    "updateComponents": {
+      "surfaceId": "looker-dashboard-surface",
+      "components": [
+        {
+          "id": "root",
+          "component": "Column",
+          "align": "stretch",
+          "children": ["db-header", "kpi-row", "db-divider", "table-header", "records-list"]
+        },
+        {
+          "id": "db-header",
+          "component": "Text",
+          "variant": "h1",
+          "text": { "path": "/dashboardTitle" }
+        },
+        {
+          "id": "kpi-row",
+          "component": "Row",
+          "justify": "spaceBetween",
+          "children": ["kpi-card-1", "kpi-card-2", "kpi-card-3"]
+        },
+        {
+          "id": "kpi-card-1",
+          "component": "Card",
+          "child": "kpi-col-1"
+        },
+        {
+          "id": "kpi-col-1",
+          "component": "Column",
+          "align": "center",
+          "children": ["kpi-label-1", "kpi-val-1"]
+        },
+        {
+          "id": "kpi-label-1",
+          "component": "Text",
+          "variant": "caption",
+          "text": "Total Sales"
+        },
+        {
+          "id": "kpi-val-1",
+          "component": "Text",
+          "variant": "h2",
+          "text": { "path": "/kpis/totalSales" }
+        },
+        {
+          "id": "kpi-card-2",
+          "component": "Card",
+          "child": "kpi-col-2"
+        },
+        {
+          "id": "kpi-col-2",
+          "component": "Column",
+          "align": "center",
+          "children": ["kpi-label-2", "kpi-val-2"]
+        },
+        {
+          "id": "kpi-label-2",
+          "component": "Text",
+          "variant": "caption",
+          "text": "Active Customers"
+        },
+        {
+          "id": "kpi-val-2",
+          "component": "Text",
+          "variant": "h2",
+          "text": { "path": "/kpis/activeCustomers" }
+        },
+        {
+          "id": "kpi-card-3",
+          "component": "Card",
+          "child": "kpi-col-3"
+        },
+        {
+          "id": "kpi-col-3",
+          "component": "Column",
+          "align": "center",
+          "children": ["kpi-label-3", "kpi-val-3"]
+        },
+        {
+          "id": "kpi-label-3",
+          "component": "Text",
+          "variant": "caption",
+          "text": "Average Order Value"
+        },
+        {
+          "id": "kpi-val-3",
+          "component": "Text",
+          "variant": "h2",
+          "text": { "path": "/kpis/aov" }
+        },
+        {
+          "id": "db-divider",
+          "component": "Divider"
+        },
+        {
+          "id": "table-header",
+          "component": "Text",
+          "variant": "h3",
+          "text": "Detailed Performance Records"
+        },
+        {
+          "id": "records-list",
+          "component": "List",
+          "direction": "vertical",
+          "children": {
+            "componentId": "record-row-template",
+            "path": "/records"
+          }
+        },
+        {
+          "id": "record-row-template",
+          "component": "Card",
+          "child": "record-row-layout"
+        },
+        {
+          "id": "record-row-layout",
+          "component": "Row",
+          "justify": "spaceBetween",
+          "children": ["record-dimension", "record-measure"]
+        },
+        {
+          "id": "record-dimension",
+          "component": "Text",
+          "variant": "body",
+          "text": { "path": "dimVal" }
+        },
+        {
+          "id": "record-measure",
+          "component": "Text",
+          "variant": "h3",
+          "text": { "path": "measVal" }
+        }
+      ]
+    }
+  },
+  {
+    "version": "v0.9",
+    "updateDataModel": {
+      "surfaceId": "looker-dashboard-surface",
+      "path": "/",
+      "value": {
+        "dashboardTitle": "Looker Analytics Dashboard",
+        "kpis": {
+          "totalSales": "$48,091",
+          "activeCustomers": "1,245",
+          "aov": "$38.60"
+        },
+        "records": [
+          { "dimVal": "New York", "measVal": "$15,230" },
+          { "dimVal": "California", "measVal": "$12,840" },
+          { "dimVal": "Texas", "measVal": "$8,910" },
+          { "dimVal": "Florida", "measVal": "$6,120" },
+          { "dimVal": "Illinois", "measVal": "$4,991" }
+        ]
+      }
+    }
+  }
+]
